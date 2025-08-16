@@ -1,0 +1,28 @@
+# Configuration file for the Options Trading Bot
+
+[trading_parameters]
+# Timeframe for the chart data (e.g., '1m', '5m', '15m', '1h')
+timeframe = "5m"
+
+# Lookback period in candles for fetching historical data
+lookback_period = 200
+
+# The number of candles before and after the HMA cross to look for a MACD confirmation.
+macd_confirmation_window = 3
+
+[risk_management]
+# Maximum number of stop-losses allowed in a single day.
+max_stop_losses_per_day = 2
+
+# Position sizing (e.g., 1 for one lot). Not yet implemented in logic.
+position_size = 1
+
+[data_settings]
+# "CSV" or "LIVE"
+data_source = "CSV"
+# Path to the historical data file if data_source is "CSV"
+csv_file_path = "options_trading_bot/data/sample_data.csv"
+
+[tickers]
+# List of tickers to scan
+names = ["BANKNIFTY", "RELIANCE"]

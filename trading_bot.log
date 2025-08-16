@@ -1,0 +1,186 @@
+2025-08-16 07:08:20,825 - trading_bot - INFO - Starting backtest...
+2025-08-16 07:08:20,826 - trading_bot - INFO - Reading data from dummy_data.csv
+2025-08-16 07:08:20,847 - trading_bot - INFO - Processing 1 candles...
+2025-08-16 07:08:20,847 - trading_bot - INFO - No trades were executed during the backtest.
+2025-08-16 07:08:20,847 - trading_bot - INFO - Generating plot of backtest results...
+2025-08-16 07:08:21,657 - trading_bot - INFO - Backtest plot saved to backtest_results.png
+2025-08-16 07:08:21,657 - trading_bot - INFO - Backtest finished.
+2025-08-16 07:21:48,465 - trading_bot - INFO - Loading data from options_trading_bot/data/sample_data.csv...
+2025-08-16 07:21:48,480 - trading_bot - INFO - Successfully loaded 49 rows of data.
+2025-08-16 07:21:48,481 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:21:48,506 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:21:48,508 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:21:48,510 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:21:48,510 - trading_bot - INFO - Position entered: {'signal_type': 'CALL', 'entry_price': 100, 'stop_loss': 95}
+2025-08-16 07:21:48,510 - trading_bot - WARNING - Cannot place a new trade: a position is already active.
+2025-08-16 07:21:48,510 - trading_bot - INFO - Exiting position: {'signal_type': 'CALL', 'entry_price': 100, 'stop_loss': 95}
+2025-08-16 07:21:48,510 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:21:48,510 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:21:48,510 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:21:48,510 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:21:48,511 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:21:48,511 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:21:48,511 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:21:48,511 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:21:48,511 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:21:48,511 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:21:48,511 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:21:48,511 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:21:48,511 - trading_bot - INFO - Stop-loss recorded. Total for today: 3/2
+2025-08-16 07:21:48,511 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:21:48,519 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:21:48,534 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:21:48,535 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:21:48,540 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:21:48,555 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:21:48,555 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:21:48,557 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:21:48,557 - trading_bot - INFO - Potential PUT signal: Price crossed below HMA at index 4
+2025-08-16 07:21:48,557 - trading_bot - INFO - MACD confirmation found for PUT at index 1
+2025-08-16 07:21:48,557 - trading_bot - INFO - Trade signal found: {'signal_type': 'PUT', 'entry_price': 104, 'stop_loss': 107, 'signal_candle_time': Timestamp('2023-01-01 09:35:00')}
+2025-08-16 07:21:48,563 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:21:48,578 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:21:48,579 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:21:48,579 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:21:48,579 - trading_bot - ERROR - DataFrame is missing required indicator columns: ['close', 'HMA_14', 'MACD_12_26_9', 'MACDs_12_26_9']
+2025-08-16 07:21:48,584 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:21:48,598 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:21:48,599 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:21:48,601 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:21:48,601 - trading_bot - INFO - No new trade signals found.
+2025-08-16 07:22:52,046 - trading_bot - INFO - Loading data from options_trading_bot/data/sample_data.csv...
+2025-08-16 07:22:52,052 - trading_bot - INFO - Successfully loaded 49 rows of data.
+2025-08-16 07:22:52,052 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:22:52,067 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:22:52,068 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:22:52,069 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:22:52,069 - trading_bot - INFO - Position entered: {'signal_type': 'CALL'}
+2025-08-16 07:22:52,069 - trading_bot - WARNING - Cannot place a new trade: a position is already active.
+2025-08-16 07:22:52,069 - trading_bot - INFO - Exiting position: {'signal_type': 'CALL'}
+2025-08-16 07:22:52,069 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:22:52,069 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:22:52,069 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:22:52,070 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:22:52,070 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:22:52,070 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:22:52,070 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:22:52,070 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:22:52,070 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:22:52,070 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:22:52,070 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:22:52,070 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:22:52,070 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:22:52,073 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:22:52,086 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:22:52,087 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:22:52,089 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:22:52,092 - trading_bot - INFO - Potential PUT signal: Price crossed below HMA at index 1
+2025-08-16 07:22:52,092 - trading_bot - INFO - MACD confirmation found for PUT at index 3
+2025-08-16 07:22:52,092 - trading_bot - INFO - Trade signal found: {'signal_type': 'PUT', 'entry_price': 129.0, 'stop_loss': 130.0, 'signal_candle_time': Timestamp('2023-01-01 12:05:00')}
+2025-08-16 07:22:52,093 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:22:52,096 - trading_bot - INFO - Potential PUT signal: Price crossed below HMA at index 1
+2025-08-16 07:22:52,096 - trading_bot - INFO - MACD confirmation found for PUT at index 3
+2025-08-16 07:22:52,096 - trading_bot - INFO - Trade signal found: {'signal_type': 'PUT', 'entry_price': 129.0, 'stop_loss': 130.0, 'signal_candle_time': Timestamp('2023-01-01 12:05:00')}
+2025-08-16 07:22:52,097 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:22:52,100 - trading_bot - INFO - No new trade signals found.
+2025-08-16 07:22:52,102 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:22:52,102 - trading_bot - INFO - Potential CALL signal: Price crossed above HMA at index 14
+2025-08-16 07:22:52,105 - trading_bot - INFO - Potential PUT signal: Price crossed below HMA at index 1
+2025-08-16 07:22:52,105 - trading_bot - INFO - MACD confirmation found for PUT at index 3
+2025-08-16 07:22:52,105 - trading_bot - INFO - Trade signal found: {'signal_type': 'PUT', 'entry_price': 129.0, 'stop_loss': 130.0, 'signal_candle_time': Timestamp('2023-01-01 12:05:00')}
+2025-08-16 07:23:40,825 - trading_bot - INFO - Loading data from options_trading_bot/data/sample_data.csv...
+2025-08-16 07:23:40,831 - trading_bot - INFO - Successfully loaded 49 rows of data.
+2025-08-16 07:23:40,831 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:23:40,845 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:23:40,847 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:23:40,847 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:23:40,848 - trading_bot - INFO - Position entered: {'signal_type': 'CALL'}
+2025-08-16 07:23:40,848 - trading_bot - WARNING - Cannot place a new trade: a position is already active.
+2025-08-16 07:23:40,848 - trading_bot - INFO - Exiting position: {'signal_type': 'CALL'}
+2025-08-16 07:23:40,848 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:23:40,848 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:23:40,848 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:23:40,848 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:23:40,848 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:23:40,848 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:23:40,848 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:23:40,848 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:23:40,848 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:23:40,848 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:23:40,848 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:23:40,849 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:23:40,849 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:23:40,852 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:23:40,865 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:23:40,866 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:23:40,868 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:23:40,868 - trading_bot - INFO - Potential CALL signal: Price crossed above HMA at index 15
+2025-08-16 07:23:40,869 - trading_bot - INFO - MACD confirmation found for CALL at index 15
+2025-08-16 07:23:40,869 - trading_bot - INFO - Trade signal found: {'signal_type': 'CALL', 'entry_price': 101.0, 'stop_loss': 121.5, 'signal_candle_time': Timestamp('2023-01-01 13:15:00')}
+2025-08-16 07:23:40,869 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:23:40,872 - trading_bot - INFO - Potential PUT signal: Price crossed below HMA at index 1
+2025-08-16 07:23:40,872 - trading_bot - INFO - MACD confirmation found for PUT at index 3
+2025-08-16 07:23:40,873 - trading_bot - INFO - Trade signal found: {'signal_type': 'PUT', 'entry_price': 129.0, 'stop_loss': 130.0, 'signal_candle_time': Timestamp('2023-01-01 12:05:00')}
+2025-08-16 07:23:40,873 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:23:40,876 - trading_bot - INFO - No new trade signals found.
+2025-08-16 07:23:40,878 - trading_bot - INFO - Scanning for trade signals...
+2025-08-16 07:23:40,878 - trading_bot - INFO - Potential PUT signal: Price crossed below HMA at index 15
+2025-08-16 07:23:40,878 - trading_bot - INFO - MACD confirmation found for PUT at index 12
+2025-08-16 07:23:40,879 - trading_bot - INFO - Trade signal found: {'signal_type': 'PUT', 'entry_price': 99.0, 'stop_loss': 123.0, 'signal_candle_time': Timestamp('2023-01-01 13:15:00')}
+2025-08-16 07:32:46,096 - trading_bot - INFO - Loading data from options_trading_bot/data/sample_data.csv...
+2025-08-16 07:32:46,110 - trading_bot - INFO - Successfully loaded 49 rows of data.
+2025-08-16 07:32:46,110 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:32:46,135 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:32:46,136 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:32:46,137 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:32:46,138 - trading_bot - INFO - Position entered: {'signal_type': 'CALL'}
+2025-08-16 07:32:46,138 - trading_bot - WARNING - Cannot place a new trade: a position is already active.
+2025-08-16 07:32:46,138 - trading_bot - INFO - Exiting position: {'signal_type': 'CALL'}
+2025-08-16 07:32:46,138 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:32:46,138 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:32:46,138 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:32:46,138 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:32:46,138 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:32:46,138 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:32:46,138 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:32:46,138 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:32:46,138 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:32:46,138 - trading_bot - INFO - New trading day detected. Resetting daily stop-loss counter.
+2025-08-16 07:32:46,139 - trading_bot - INFO - Stop-loss recorded. Total for today: 1/2
+2025-08-16 07:32:46,139 - trading_bot - INFO - Stop-loss recorded. Total for today: 2/2
+2025-08-16 07:32:46,139 - trading_bot - WARNING - Cannot place a new trade: daily stop-loss limit (2) reached.
+2025-08-16 07:32:46,143 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:32:46,158 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:32:46,159 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:32:46,162 - trading_bot - INFO - Scanning for latest trade signal...
+2025-08-16 07:32:46,163 - trading_bot - INFO - Found trade signal via scanner: {'signal_type': 'CALL', 'entry_price': 101.0, 'stop_loss': 121.5, 'signal_candle_time': Timestamp('2023-01-01 13:15:00')}
+2025-08-16 07:32:46,164 - trading_bot - INFO - Scanning for latest trade signal...
+2025-08-16 07:32:46,167 - trading_bot - INFO - Found trade signal via scanner: {'signal_type': 'PUT', 'entry_price': 129.0, 'stop_loss': 130.0, 'signal_candle_time': Timestamp('2023-01-01 12:05:00')}
+2025-08-16 07:32:46,168 - trading_bot - INFO - Scanning for latest trade signal...
+2025-08-16 07:32:46,171 - trading_bot - INFO - No new trade signals found by scanner.
+2025-08-16 07:32:46,173 - trading_bot - INFO - Scanning for latest trade signal...
+2025-08-16 07:32:46,174 - trading_bot - INFO - Found trade signal via scanner: {'signal_type': 'PUT', 'entry_price': 99.0, 'stop_loss': 123.0, 'signal_candle_time': Timestamp('2023-01-01 13:15:00')}
+2025-08-16 07:37:29,822 - trading_bot - INFO - Loading configuration from options_trading_bot/config/settings.toml
+2025-08-16 07:37:29,823 - trading_bot - INFO - Loading data from data/sample_data.csv...
+2025-08-16 07:37:29,825 - trading_bot - ERROR - File not found: data/sample_data.csv
+2025-08-16 07:38:07,824 - trading_bot - INFO - Loading configuration from options_trading_bot/config/settings.toml
+2025-08-16 07:38:07,825 - trading_bot - INFO - Loading data from options_trading_bot/data/sample_data.csv...
+2025-08-16 07:38:07,840 - trading_bot - INFO - Successfully loaded 49 rows of data.
+2025-08-16 07:38:07,840 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:38:07,860 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:38:07,862 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:38:07,862 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:38:07,862 - trading_bot - INFO - Starting backtest simulation...
+2025-08-16 07:38:39,757 - trading_bot - INFO - Loading configuration from options_trading_bot/config/settings.toml
+2025-08-16 07:38:39,757 - trading_bot - INFO - Loading data from options_trading_bot/data/sample_data.csv...
+2025-08-16 07:38:39,769 - trading_bot - INFO - Successfully loaded 49 rows of data.
+2025-08-16 07:38:39,769 - trading_bot - INFO - Adding technical indicators...
+2025-08-16 07:38:39,787 - trading_bot - INFO - Indicators (HMA, MACD, ATR) added successfully.
+2025-08-16 07:38:39,789 - trading_bot - INFO - DataFrame shape after dropping NaN values: (16, 10)
+2025-08-16 07:38:39,789 - trading_bot - INFO - RiskManager initialized with max 2 SL per day.
+2025-08-16 07:38:39,789 - trading_bot - INFO - Starting backtest simulation...
+2025-08-16 07:38:39,790 - trading_bot - INFO - Position entered: {'signal_type': 'PUT', 'entry_price': 129.0, 'stop_loss': 130.0, 'signal_candle_time': Timestamp('2023-01-01 12:05:00'), 'entry_time': Timestamp('2023-01-01 12:10:00')}
+2025-08-16 07:38:39,790 - trading_bot - INFO - Entering trade: {'signal_type': 'PUT', 'entry_price': 129.0, 'stop_loss': 130.0, 'signal_candle_time': Timestamp('2023-01-01 12:05:00'), 'entry_time': Timestamp('2023-01-01 12:10:00')}
+2025-08-16 07:38:39,790 - trading_bot - INFO - New trading day detected (2023-01-01). Resetting daily stop-loss counter.
+2025-08-16 07:38:39,792 - trading_bot - INFO - Backtest simulation finished.
+2025-08-16 07:38:39,792 - trading_bot - INFO - No trades were executed during the backtest.

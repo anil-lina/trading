@@ -1,0 +1,14 @@
+# Basic settings for the trading bot
+[trading]
+TICKER_NAME = "BANKNIFTY"
+TIMEFRAME = "5m"
+LOOKBACK_PERIOD = 100
+STOP_LOSS_ATR_MULTIPLIER = 1.5
+MAX_SL_HITS_PER_DAY = 2
+
+[indicators]
+HMA_PERIOD = 20
+MACD_FAST = 12
+MACD_SLOW = 26
+MACD_SIGNAL = 9
+ATR_PERIOD = 14
